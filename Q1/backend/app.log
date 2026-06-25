@@ -1,0 +1,175 @@
+[2026-06-25T08:26:53.664Z] [STAGE_1_FETCH_START] : {"url":"http://4.224.186"}
+[2026-06-25T08:27:14.781Z] [STAGE_1_FETCH_ERROR] : {"message":"connect ETIMEDOUT 4.224.0.186:80"}
+[2026-06-25T08:28:44.810Z] [STAGE_1_FETCH_START] : {"url":"http://4.224.186"}
+[2026-06-25T08:29:05.872Z] [STAGE_1_FETCH_ERROR] : {"message":"connect ETIMEDOUT 4.224.0.186:80"}
+[2026-06-25T08:33:50.215Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:34:10.214Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:34:11.304Z] [FETCH_ALL_ERROR] : {"message":"connect ETIMEDOUT 4.224.0.186:80"}
+[2026-06-25T08:34:31.258Z] [FETCH_ALL_ERROR] : {"message":"connect ETIMEDOUT 4.224.0.186:80"}
+[2026-06-25T08:35:27.610Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:35:32.682Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:35:37.702Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:35:37.729Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:35:41.341Z] [FETCH_ALL_START] : {"limit":"10","page":"2"}
+[2026-06-25T08:35:42.745Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:35:46.367Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:35:47.755Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:35:51.383Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:35:54.415Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T08:35:59.428Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:36:04.447Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:36:42.566Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T08:36:47.595Z] [STAGE_1_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:36:52.890Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T08:36:55.911Z] [FETCH_ALL_START] : {"limit":"20","page":"1","notification_type":"Placement"}
+[2026-06-25T08:36:57.915Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:00.935Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:02.929Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:05.943Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:33.172Z] [FETCH_ALL_START] : {"limit":"20","page":"1"}
+[2026-06-25T08:37:35.287Z] [FETCH_ALL_START] : {"limit":"5","page":"1"}
+[2026-06-25T08:37:37.564Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:37:38.182Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:40.299Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:42.587Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:43.197Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:45.319Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:45.327Z] [FETCH_ALL_START] : {"limit":"5","page":"1"}
+[2026-06-25T08:37:47.601Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:50.347Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:37:55.354Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:38:41.567Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T08:38:46.581Z] [STAGE_1_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:38:52.076Z] [FETCH_ALL_START] : {"limit":"5","page":"1"}
+[2026-06-25T08:38:54.750Z] [FETCH_ALL_START] : {"limit":"20","page":"1"}
+[2026-06-25T08:38:57.084Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:38:59.762Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:39:01.684Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T08:39:02.096Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:39:04.776Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:39:05.320Z] [FETCH_ALL_START] : {"limit":"20","page":"1"}
+[2026-06-25T08:39:06.697Z] [STAGE_1_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:39:10.342Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:39:10.966Z] [FETCH_ALL_START] : {"limit":"20","page":"2"}
+[2026-06-25T08:39:15.361Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:39:15.975Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:39:20.991Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:40:38.678Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T08:40:43.692Z] [STAGE_1_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:41:06.917Z] [FETCH_ALL_START] : {"limit":"20","page":"1"}
+[2026-06-25T08:41:11.938Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:41:16.955Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:42:29.884Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:42:34.902Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:42:39.911Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:43:00.914Z] [FETCH_ALL_START] : {"limit":"10","page":"2"}
+[2026-06-25T08:43:05.932Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:43:10.950Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:44:41.038Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T08:44:46.057Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:44:51.065Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:46:51.991Z] [FETCH_ALL_START] : {"limit":"10","page":"2","notification_type":"Result"}
+[2026-06-25T08:46:57.052Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:47:02.067Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:47:49.046Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T08:47:54.077Z] [STAGE_1_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:53:44.890Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:53:49.966Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:53:54.991Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:53:55.012Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:54:00.038Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:54:05.069Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:55:33.299Z] [FETCH_ALL_LOCAL] : {"limit":"10","page":"1"}
+[2026-06-25T08:55:33.335Z] [FETCH_ALL_LOCAL] : {"limit":"10","page":"1"}
+[2026-06-25T08:55:40.140Z] [FETCH_ALL_LOCAL] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T08:55:46.190Z] [FETCH_ALL_LOCAL] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T08:55:49.018Z] [FETCH_ALL_LOCAL] : {"limit":"10","page":"1","notification_type":"Event"}
+[2026-06-25T08:55:50.862Z] [FETCH_ALL_LOCAL] : {"limit":"10","page":"2","notification_type":"Event"}
+[2026-06-25T08:56:02.535Z] [FETCH_PRIORITY_LOCAL] : {"limit":"10"}
+[2026-06-25T08:56:54.814Z] [FETCH_PRIORITY_LOCAL] : {"limit":"5"}
+[2026-06-25T08:56:58.643Z] [FETCH_PRIORITY_LOCAL] : {"limit":"20"}
+[2026-06-25T08:57:02.012Z] [FETCH_ALL_LOCAL] : {"limit":"20","page":"1","notification_type":"Event"}
+[2026-06-25T08:57:05.310Z] [FETCH_ALL_LOCAL] : {"limit":"20","page":"1"}
+[2026-06-25T08:57:11.063Z] [FETCH_PRIORITY_LOCAL] : {"limit":"20"}
+[2026-06-25T08:57:13.408Z] [FETCH_ALL_LOCAL] : {"limit":"20","page":"1"}
+[2026-06-25T08:58:33.290Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:58:33.730Z] [FETCH_ALL_ERROR] : {"message":"Request failed with status code 401"}
+[2026-06-25T08:58:33.751Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:58:33.922Z] [FETCH_ALL_ERROR] : {"message":"Request failed with status code 401"}
+[2026-06-25T08:59:07.775Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:59:12.830Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:59:17.855Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:59:17.868Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T08:59:22.892Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:59:27.911Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:59:43.603Z] [FETCH_ALL_START] : {"limit":"10","page":"2"}
+[2026-06-25T08:59:48.627Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:59:53.641Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T08:59:58.707Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T09:00:02.964Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T09:00:03.729Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:00:07.985Z] [STAGE_1_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:00:08.749Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:00:40.147Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T09:00:45.161Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:00:50.180Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:01.051Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T09:01:06.065Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:11.081Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:38.509Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:01:42.591Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T09:01:43.529Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:47.602Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:48.553Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:48.563Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:01:52.619Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:53.573Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:01:58.587Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:02:16.759Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Event"}
+[2026-06-25T09:02:19.358Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T09:02:21.770Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:02:24.371Z] [REMOTE_PARAM_ERROR_FALLBACK] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:02:26.782Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:02:29.383Z] [CRITICAL_EXTERNAL_OFFLINE] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:03:54.943Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:04:00.043Z] [FETCH_ALL_ERROR] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:04:00.070Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:04:05.093Z] [FETCH_ALL_ERROR] : {"message":"timeout of 5000ms exceeded"}
+[2026-06-25T09:04:56.495Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:05:00.556Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:05:00.575Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:05:04.601Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:05:06.475Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T09:05:10.505Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:05:13.352Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T09:05:17.365Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:05:19.855Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Event"}
+[2026-06-25T09:05:23.877Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:05:26.833Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T09:05:30.856Z] [STAGE_1_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:05:34.711Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Event"}
+[2026-06-25T09:05:38.721Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:06:40.893Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T09:06:44.905Z] [STAGE_1_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:06:55.561Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T09:06:59.583Z] [STAGE_1_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:12:32.599Z] [FETCH_ALL_START] : {"limit":"5","page":"1","notification_type":"Event"}
+[2026-06-25T09:12:36.695Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:12:40.851Z] [FETCH_ALL_START] : {"limit":"5","page":"1"}
+[2026-06-25T09:12:44.871Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:19:50.827Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:19:54.881Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:19:54.896Z] [FETCH_ALL_START] : {"limit":"10","page":"1"}
+[2026-06-25T09:19:58.917Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:28:56.889Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T09:29:00.921Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:30:54.674Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T09:30:58.707Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:31:09.963Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Event"}
+[2026-06-25T09:31:13.990Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:32:52.890Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Placement"}
+[2026-06-25T09:32:56.909Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:33:20.958Z] [FETCH_ALL_START] : {"limit":"10","page":"1","notification_type":"Result"}
+[2026-06-25T09:33:24.978Z] [EXTERNAL_SERVER_DOWN_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
+[2026-06-25T09:34:13.578Z] [STAGE_1_FETCH_START] : {}
+[2026-06-25T09:34:17.596Z] [STAGE_1_FALLBACK] : {"message":"timeout of 4000ms exceeded"}
